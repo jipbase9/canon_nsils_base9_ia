@@ -1,0 +1,16 @@
+# Core (Cálculos exactos y manejo de datos)
+numpy>=1.20
+scipy>=1.7
+pandas>=1.3
+
+# Visualización y UI (Streamlit y gráficos)
+matplotlib>=3.5
+plotly>=5.0
+streamlit[pdf]>=1.20
+
+# Audio (TTS Online - Liviano)
+gTTS
+
+# Testing
+pytest>=7.0
+pytest-cov>=4.0

@@ -1,0 +1,96 @@
+# base9/trigonometria_b9.py
+# -*- coding: utf-8 -*-
+"""
+Tabla trigonométrica Θ₉ exacta.
+325 posiciones (0..324), valores escalados a 9**6 = 531441.
+Se calcula UNA vez con Fraction y se cachea en disco.
+"""
+from fractions import Fraction
+from pathlib import Path
+import json
+
+ESCALA_B9 = 9**6          # 531441 — precisión sub-píxel
+THETA_MAX = 324           # Círculo pleno Θ₉
+RUTA_CACHE = Path(__file__).parent / "_tabla_theta_b9.json"
+
+
+def _seno_coseno_racional(theta_idx: int):
+    """
+    Calcula seno/coseno exactos como Fraction usando serie de Taylor
+    con precisión arbitraria sobre 2π aproximado en base 9.
+    """
+    # 2π aproximado con 30 dígitos en Fraction (suficiente para 9**6)
+    # 2π = 6.283185307179586476925286766559...
+    TWO_PI = Fraction(
+        6283185307179586476925286766559,
+        10**30
+    )
+    # Ángulo en radianes como Fraction exacto
+    angulo = TWO_PI * Fraction(theta_idx, THETA_MAX + 1)
+
+    # Serie de Taylor para seno y coseno (15 términos sobran)
+    def _sen(x):
+        s = Fraction(0)
+        for n in range(0, 15):
+            num = Fraction((-1) ** n) * (x ** (2 * n + 1))
+            den = Fraction(_factorial(2 * n + 1))
+            s += num / den
+        return s
+
+    def _cos(x):
+        s = Fraction(0)
+        for n in range(0, 15):
+            num = Fraction((-1) ** n) * (x ** (2 * n))
+            den = Fraction(_factorial(2 * n))
+            s += num / den
+        return s
+
+    return _sen(angulo), _cos(angulo)
+
+
+def _factorial(n: int) -> int:
+    r = 1
+    for i in range(2, n + 1):
+        r *= i
+    return r
+
+
+def _generar_tabla():
+    """Genera la tabla completa 0..324 como enteros escalados."""
+    seno = []
+    coseno = []
+    for i in range(THETA_MAX + 1):
+        s, c = _seno_coseno_racional(i)
+        seno.append(int(s * ESCALA_B9))
+        coseno.append(int(c * ESCALA_B9))
+    return seno, coseno
+
+
+def cargar_tabla_theta():
+    """Carga la tabla desde disco o la genera si no existe."""
+    if RUTA_CACHE.exists():
+        with open(RUTA_CACHE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data["seno"], data["coseno"]
+
+    seno, coseno = _generar_tabla()
+    with open(RUTA_CACHE, "w", encoding="utf-8") as f:
+        json.dump({"seno": seno, "coseno": coseno,
+                   "escala": ESCALA_B9, "theta_max": THETA_MAX}, f)
+    return seno, coseno
+
+
+# Singleton
+_SENO, _COSENO = None, None
+
+def seno_b9(theta_idx: int) -> int:
+    global _SENO, _COSENO
+    if _SENO is None:
+        _SENO, _COSENO = cargar_tabla_theta()
+    return _SENO[theta_idx % (THETA_MAX + 1)]
+
+def coseno_b9(theta_idx: int) -> int:
+    global _SENO, _COSENO
+    if _SENO is None:
+        _SENO, _COSENO = cargar_tabla_theta()
+    return _COSENO[theta_idx % (THETA_MAX + 1)]

@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.git
+.gitignore
+htmlcov
+.coverage
+*.egg-info
+build
+dist
+graficas/*.png
+docs/site

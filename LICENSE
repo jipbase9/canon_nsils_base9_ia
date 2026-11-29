@@ -1,0 +1,114 @@
+================================================================================
+CANON NSILS — MOTOR MATEMÁTICO BASE 9 / BASE 9 MATHEMATICAL ENGINE
+Copyright (c) 2026 J. Inostroza P.
+Todos los derechos reservados / All rights reserved.
+http://www.base9.cl
+contact: jipbase@base9.cl
+================================================================================
+
+--------------------------------------------------------------------------------
+VERSIÓN EN ESPAÑOL
+--------------------------------------------------------------------------------
+
+1. ALCANCE Y PERMISO DE ESTUDIO ACADÉMICO
+Se concede exclusivamente un permiso no exclusivo, revocable e intransferible
+para leer, consultar, estudiar y ejecutar este software, su código fuente
+(Python y Lean) y su documentación asociada con fines estrictamente académicos,
+educativos o de investigación científica, siempre que la obra se mantenga
+ÍNTEGRA, COMPLETA y SIN ALTERACIONES.
+
+2. PROHIBICIONES ESTRICTAS
+Queda estrictamente prohibida, sin la autorización previa, expresa y por
+escrito del titular del copyright (J. Inostroza P.):
+  a) La modificación, edición, alteración, traducción o creación de obras
+     derivadas de este texto, de sus fórmulas, constantes, parámetros, suites
+     de verificación o del código fuente asociado en Python y Lean.
+  b) La comercialización, venta, arrendamiento, sublicenciamiento o cualquier
+     forma de explotación comercial, directa o indirecta.
+  c) La distribución, publicación o redistribución de versiones modificadas,
+     alteradas, parciales o no oficiales del sistema.
+
+3. CLÁUSULA DE AUTORIDAD Y FUENTE DE VERDAD
+Los documentos impresos o en formato PDF constituyen obras de difusión y
+referencia teórica que pueden contener errores involuntarios de tipeo o
+transcripción. La versión validada, oficial y la autoridad matemática
+definitiva del Canon NSils es el Motor Matemático Base 9 en Python junto con su
+formalización en Lean. En caso de cualquier discrepancia entre las fórmulas
+impresas y el comportamiento del código, el motor de ejecución y sus suites de
+tests automatizados prevalecerán como la verdad matemática absoluta del sistema.
+
+4. NOTA DE INTEGRIDAD DEL SISTEMA Y NO MANIPULACIÓN
+Debido a la naturaleza exacta y autoconsistente del Motor Matemático Base 9,
+el sistema opera bajo aritmética racional exacta, cerradura algebraica y
+auditoría automática contra regresiones. Cualquier alteración en una sola
+línea de código, constante o parámetro del Motor Matemático original anula la
+integridad del canon y provocará errores encadenados y fallas críticas en la
+cadena de cálculo.
+Para preservar la validez científica y el correcto funcionamiento de los tests
+de verificación, esta obra está cerrada y debe ejecutarse única y
+exclusivamente en su estado original e inalterado.
+
+5. PROTECCIÓN LEGAL Y EXCLUSIÓN DE GARANTÍAS
+Esta obra está protegida por la Ley N° 17.336 sobre Propiedad Intelectual de
+Chile y por los tratados internacionales vigentes en materia de derechos de
+autor.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL" ("AS IS"), SIN GARANTÍA DE NINGÚN TIPO,
+EXPRESA O IMPLÍCITA, INCLUYENDO, PERO NO LIMITÁNDOSE A, GARANTÍAS DE
+COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR O NO INFRACCIÓN. EN
+NINGÚN CASO EL AUTOR O TITULAR DEL COPYRIGHT SERÁ RESPONSABLE POR RECLAMOS,
+DAÑOS, PÉRDIDAS DE DATOS O RESULTADOS DERIVADOS DEL USO O EJECUCIÓN DEL
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+ENGLISH VERSION
+--------------------------------------------------------------------------------
+
+1. SCOPE AND PERMISSION FOR ACADEMIC STUDY
+A non-exclusive, revocable, and non-transferable permission is granted solely
+to read, inspect, study, and execute this software, its source code (Python and
+Lean), and its associated documentation for strictly academic, educational, or
+scientific research purposes, provided that the work remains COMPLETE, INTACT,
+and UNALTERED.
+
+2. STRICT PROHIBITIONS
+Without the prior, express, written authorization of the copyright holder
+(J. Inostroza P.), the following actions are strictly prohibited:
+  a) Modifying, editing, altering, translating, or creating derivative works of
+     this text, its formulas, constants, parameters, verification suites, or
+     the associated Python and Lean source code.
+  b) Commercializing, selling, renting, sublicensing, or engaging in any direct
+     or indirect commercial exploitation.
+  c) Distributing, publishing, or redistributing modified, altered, partial, or
+     unofficial versions of the system.
+
+3. AUTHORITY AND SOURCE OF TRUTH CLAUSE
+Printed or PDF documents constitute theoretical reference and dissemination
+works that may contain unintentional typographical or transcription errors.
+The validated, official version and definitive mathematical authority of the
+NSils Canon is the Base 9 Mathematical Engine in Python together with its Lean
+formalization. In the event of any discrepancy between printed formulas and
+code behavior, the execution engine and its automated test suites shall prevail
+as the absolute mathematical truth of the system.
+
+4. SYSTEM INTEGRITY AND NON-MANIPULATION NOTICE
+Due to the exact and self-consistent nature of the Base 9 Mathematical Engine,
+the system operates under exact rational arithmetic, algebraic closure, and
+automated regression auditing. Any alteration to a single line of code,
+constant, or parameter of the original Mathematical Engine voids the integrity
+of the canon and will trigger cascading errors and critical failures across the
+computation chain.
+To preserve scientific validity and the proper execution of verification tests,
+this work is closed and must be executed solely and exclusively in its original,
+unaltered state.
+
+5. LEGAL PROTECTION AND DISCLAIMER OF WARRANTIES
+This work is protected under Chilean Intellectual Property Law No. 17.336 and
+applicable international copyright treaties.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, DATA LOSS, OR
+OTHER LIABILITY ARISING FROM THE USE OR EXECUTION OF THIS SOFTWARE.
+================================================================================

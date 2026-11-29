@@ -1,0 +1,83 @@
+# ============================================================
+# ARCHIVOS GENERADOS POR PYTHON
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ============================================================
+# ENTORNOS VIRTUALES
+# ============================================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ============================================================
+# TESTING Y COBERTURA
+# ============================================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ============================================================
+# STREAMLIT Y DOCUMENTACIÓN
+# ============================================================
+.streamlit/secrets.toml
+site/
+
+# ============================================================
+# MODELOS DE IA PESADOS (Piper TTS)
+# ============================================================
+models/piper/*.onnx
+models/piper/*.onnx.json
+*.onnx
+*.onnx.json
+
+# ============================================================
+# ARCHIVOS BASURA DE TU PROYECTO
+# ============================================================
+# Backups
+app.py.bak
+*.bak
+*.tmp
+
+# Archivos sin extensión que estaban en la raíz
+0
+50
+300
+
+# Reportes de verificacion generados
+resultado_verificacion.txt
+
+# Parches temporales de la carpeta diag
+diag/fix_*.py
+
+# ============================================================
+# SISTEMAS OPERATIVOS
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini

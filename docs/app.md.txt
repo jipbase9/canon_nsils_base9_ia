@@ -1,0 +1,14 @@
+
+---
+
+### ARCHIVO 4: `docs/app.md`
+
+```markdown
+# App Streamlit
+
+El motor incluye una app web interactiva construida con Streamlit.
+
+## Ejecutar la app
+
+```bash
+streamlit run app.py --server.port 8501

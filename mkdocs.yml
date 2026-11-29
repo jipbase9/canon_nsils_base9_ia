@@ -1,0 +1,42 @@
+site_name: Motor Base 9
+site_description: Sistema Matemático Helicoidal - Canon NSils
+site_author: J. Inostroza P.
+
+theme:
+  name: material
+  language: es
+  palette:
+    primary: indigo
+    accent: cyan
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Inicio: index.md
+  - Instalación: instalacion.md
+  - Uso: uso.md
+  - App Streamlit: app.md
+  - API REST: api.md
+  - Constantes: constantes.md
+  - Tests: tests.md
+  - Acerca de: acerca.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed
+  - tables
+  - toc:
+      permalink: true
+  - attr_list
+
+plugins:
+  - search
